@@ -4,7 +4,7 @@
   <meta name="google-site-verification" content="9kUQ70RaHv3cImmpBgoOnARALti934Ze9rRM_QDtqJQ" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GoRec Solutions 高瑞科技 | Tokyo On-Site IT / AV Infrastructure &amp; Logistics</title>
+  <title>高瑞科技 | 東京在地 IT / AV 基礎設施與設備後勤支援</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Inter, Noto Sans TC, Noto Sans JP, Space Grotesk -->
@@ -65,10 +65,7 @@
           <span class="absolute top-0 right-0 w-2.5 h-2.5 bg-brand-red"></span>
         </div>
         <div class="flex flex-col">
-          <span class="font-display font-bold text-base sm:text-lg tracking-tight leading-none text-white">
-            GoRec <span class="text-slate-300 font-normal">Solutions</span>
-          </span>
-          <span class="text-[11px] text-slate-400 tracking-wider mt-0.5" data-i18n="brandSub">高瑞科技</span>
+          <span class="font-display font-bold text-base sm:text-lg tracking-tight leading-none text-white" data-i18n="brandMain">高瑞科技</span>
         </div>
       </a>
 
@@ -90,33 +87,90 @@
   </header>
 
   <!-- Hero Section -->
-  <section class="navy-grid-bg text-white py-20 sm:py-28 border-b border-slate-800 relative overflow-hidden">
+  <section class="navy-grid-bg text-white py-20 sm:py-24 border-b border-slate-800 relative overflow-hidden">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800/90 border border-slate-700 text-xs font-medium text-slate-200 mb-6">
-          <span class="w-2 h-2 rounded-full bg-brand-red"></span>
-          <span data-i18n="heroBadge">TOKYO, JAPAN • 中・英・日三語在地技術窗口</span>
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800/90 border border-slate-700 text-xs font-medium text-slate-200 mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-red"></span>
+            <span data-i18n="heroBadge">日本東京 • 中・英・日三語在地技術窗口</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-tight mb-6">
+            <span data-i18n="heroTitle1">東京在地 IT / AV 基礎設施</span><br />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-slate-100 to-red-400" data-i18n="heroTitle2">
+              與設備後勤支援夥伴
+            </span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8" data-i18n="heroDesc">
+            高瑞科技專為海外企業、新設立日本法人與跨國 IT 團隊提供東京在地支援。從設備代收驗貨、機房結構化佈線、會議室 AV 整合到現場 Console 連線，單一三語窗口高效落地。
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="#contact" class="px-6 py-3 rounded-lg bg-brand-red hover:bg-brand-redDark text-white font-medium text-sm sm:text-base shadow-lg shadow-red-950/40 transition flex items-center gap-2">
+              <i class="fa-regular fa-paper-plane"></i>
+              <span data-i18n="heroCtaPrimary">諮詢專案與設備支援</span>
+            </a>
+            <a href="#services" class="px-6 py-3 rounded-lg bg-slate-800/90 hover:bg-slate-700 border border-slate-600 text-slate-100 font-medium text-sm sm:text-base transition" data-i18n="heroCtaSecondary">
+              瀏覽服務項目
+            </a>
+          </div>
         </div>
 
-        <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-tight mb-6">
-          <span data-i18n="heroTitle1">東京在地 IT / AV 基礎設施</span><br />
-          <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-slate-100 to-red-400" data-i18n="heroTitle2">
-            與設備後勤支援夥伴
-          </span>
-        </h1>
+        <!-- Right Terminal Window Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-[#131C2E]/95 border border-slate-700/80 p-6 shadow-2xl backdrop-blur">
+            <!-- Window Top Bar -->
+            <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-800">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-[#EF4444]"></span>
+                <span class="w-3 h-3 rounded-full bg-[#F59E0B]"></span>
+                <span class="w-3 h-3 rounded-full bg-[#10B981]"></span>
+              </div>
+              <span class="font-mono text-[11px] tracking-widest text-slate-400">TOKYO, JAPAN // GOREC</span>
+            </div>
 
-        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl" data-i18n="heroDesc">
-          GoRec Solutions（高瑞科技）專為海外企業、新設立日本法人與跨國 IT 團隊提供東京在地支援。從設備代收驗貨、機房結構化佈線、會議室 AV 整合到現場遠端連線配合，單一三語窗口高效落地。
-        </p>
+            <!-- 3 Pillar Cards inside Terminal -->
+            <div class="space-y-3.5">
+              <!-- Card 01 -->
+              <div class="rounded-xl bg-[#1A2438] border border-slate-700/70 p-4 flex items-start gap-3.5 hover:border-red-500/40 transition">
+                <div class="w-10 h-10 rounded-lg bg-red-500/15 border border-red-500/30 text-red-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-box-open text-sm"></i>
+                </div>
+                <div>
+                  <div class="font-mono text-[11px] font-bold tracking-wider text-red-400">01 • LOGISTICS</div>
+                  <div class="font-bold text-sm sm:text-base text-white mt-0.5" data-i18n="term1Title">日本設備代收・驗貨・保管・轉寄</div>
+                  <div class="text-xs text-slate-400 mt-1" data-i18n="term1Sub">開箱通電初檢、短期暫存與指定日時現場配送</div>
+                </div>
+              </div>
 
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="#contact" class="px-6 py-3 rounded-lg bg-brand-red hover:bg-brand-redDark text-white font-medium text-sm sm:text-base shadow-lg shadow-red-950/40 transition flex items-center gap-2">
-            <i class="fa-regular fa-paper-plane"></i>
-            <span data-i18n="heroCtaPrimary">諮詢專案與設備支援</span>
-          </a>
-          <a href="#services" class="px-6 py-3 rounded-lg bg-slate-800/90 hover:bg-slate-700 border border-slate-600 text-slate-100 font-medium text-sm sm:text-base transition" data-i18n="heroCtaSecondary">
-            瀏覽服務項目
-          </a>
+              <!-- Card 02 -->
+              <div class="rounded-xl bg-[#1A2438] border border-slate-700/70 p-4 flex items-start gap-3.5 hover:border-blue-500/40 transition">
+                <div class="w-10 h-10 rounded-lg bg-blue-500/15 border border-blue-500/30 text-blue-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-network-wired text-sm"></i>
+                </div>
+                <div>
+                  <div class="font-mono text-[11px] font-bold tracking-wider text-blue-400">02 • SMART HANDS</div>
+                  <div class="font-bold text-sm sm:text-base text-white mt-0.5" data-i18n="term2Title">現場技術支援（Smart Hands）</div>
+                  <div class="text-xs text-slate-400 mt-1" data-i18n="term2Sub">機櫃上架、LAN/光纖佈線、遠端 Console 輔助與弱電安裝</div>
+                </div>
+              </div>
+
+              <!-- Card 03 -->
+              <div class="rounded-xl bg-[#1A2438] border border-slate-700/70 p-4 flex items-start gap-3.5 hover:border-emerald-500/40 transition">
+                <div class="w-10 h-10 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-video text-sm"></i>
+                </div>
+                <div>
+                  <div class="font-mono text-[11px] font-bold tracking-wider text-emerald-400">03 • TURNKEY OFFICE</div>
+                  <div class="font-bold text-sm sm:text-base text-white mt-0.5" data-i18n="term3Title">新設辦公室 IT・會議室 AV 統包建置</div>
+                  <div class="text-xs text-slate-400 mt-1" data-i18n="term3Sub">商業光纖申請、企業 Wi-Fi/UPS、Webex/Teams/Zoom 導入</div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -132,7 +186,7 @@
         </div>
         <div>
           <div class="text-2xl font-display font-bold text-white">Smart Hands</div>
-          <div class="text-xs text-slate-400 mt-1" data-i18n="stat3">機櫃上架與遠端聯調配合</div>
+          <div class="text-xs text-slate-400 mt-1" data-i18n="stat3">機櫃上架與現場 Console 配合</div>
         </div>
         <div>
           <div class="text-2xl font-display font-bold text-red-400">IT &amp; AV</div>
@@ -189,7 +243,7 @@
           </div>
           <h3 class="text-lg font-bold text-slate-900 mb-3" data-i18n="srv2Title">現場技術支援（Smart Hands）</h3>
           <p class="text-sm text-slate-600 leading-relaxed mb-5" data-i18n="srv2Desc">
-            無需派員專程飛往日本，由我們擔任您的東京現場雙手，精準執行物理上架、佈線與遠端設定聯調。
+            無需派員專程飛往日本，由我們擔任您的東京現場雙手，精準執行物理上架、佈線與現場 Console 遠端設定配合。
           </p>
           <ul class="space-y-2.5 text-sm text-slate-700">
             <li class="flex items-start gap-2.5">
@@ -198,7 +252,7 @@
             </li>
             <li class="flex items-start gap-2.5">
               <i class="fa-solid fa-check text-brand-red mt-1 text-xs"></i>
-              <span data-i18n="srv2Li2">提供現場連線支援，配合海外工程師遠端設定與測試</span>
+              <span data-i18n="srv2Li2">提供現場 Console 連線，配合海外工程師遠端設定</span>
             </li>
             <li class="flex items-start gap-2.5">
               <i class="fa-solid fa-check text-brand-red mt-1 text-xs"></i>
@@ -227,520 +281,4 @@
             </li>
             <li class="flex items-start gap-2.5">
               <i class="fa-solid fa-check text-brand-blue mt-1 text-xs"></i>
-              <span data-i18n="srv3Li3">會議室視訊（Webex / Teams / Zoom）與商業音響整合</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Workflow Section (Silver Gradient) -->
-  <section id="workflow" class="py-20 silver-gradient border-y border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <div class="inline-flex items-center gap-2 text-brand-blue font-semibold text-xs uppercase tracking-widest mb-2">
-          <span data-i18n="flowTag">COLLABORATION WORKFLOW</span>
-        </div>
-        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900" data-i18n="flowHeading">三步驟標準跨國協作流程</h2>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6 relative">
-        <!-- Step 1 -->
-        <div class="bg-white/95 backdrop-blur rounded-2xl p-7 border border-slate-200/80 shadow-sm relative">
-          <div class="w-10 h-10 rounded-lg bg-brand-blue text-white font-display font-bold flex items-center justify-center mb-5">01</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2" data-i18n="step1Title">需求確認與設備寄出</h3>
-          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="step1Desc">
-            透過中／英／日三語確認施工範圍或收貨清單；設備寄抵東京後，即時回傳開箱照片與通電檢測狀態。
-          </p>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="bg-white/95 backdrop-blur rounded-2xl p-7 border border-slate-200/80 shadow-sm relative">
-          <div class="w-10 h-10 rounded-lg bg-brand-navy text-white font-display font-bold flex items-center justify-center mb-5">02</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2" data-i18n="step2Title">東京在地執行與遠端連線配合</h3>
-          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="step2Desc">
-            依排程送達客戶現場，完成機櫃上架、結構化佈線與 AV 安裝，並提供現場連線支援，配合海外工程師進行遠端設定與測試。
-          </p>
-        </div>
-
-        <!-- Step 3 -->
-        <div class="bg-white/95 backdrop-blur rounded-2xl p-7 border border-slate-200/80 shadow-sm relative">
-          <div class="w-10 h-10 rounded-lg bg-brand-red text-white font-display font-bold flex items-center justify-center mb-5">03</div>
-          <h3 class="font-bold text-lg text-slate-900 mb-2" data-i18n="step3Title">測試驗收與報告交付</h3>
-          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="step3Desc">
-            完成線路標籤整理、訊號與連線測試，提供完整現場完工照片與設備清點紀錄，順利交付上線。
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Advantages Section -->
-  <section id="advantages" class="py-20 bg-white">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12 items-center">
-        <div class="lg:col-span-5">
-          <div class="flex items-center gap-2 text-brand-red font-semibold text-xs uppercase tracking-widest mb-2">
-            <span class="w-6 h-0.5 bg-brand-red"></span>
-            <span data-i18n="advTag">WHY GOREC SOLUTIONS</span>
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4" data-i18n="advHeading">為什麼選擇高瑞科技？</h2>
-          <p class="text-slate-600 text-sm sm:text-base leading-relaxed" data-i18n="advDesc">
-            日本企業大樓與電信商對施工規範、進場申請及日文溝通要求嚴謹。我們熟悉日本在地商業大樓物業流程，同時能直接以中文與英文向您的總部團隊精準匯報。
-          </p>
-        </div>
-
-        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
-          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
-            <i class="fa-solid fa-language text-brand-blue text-xl mb-3"></i>
-            <h4 class="font-bold text-slate-900 mb-1.5" data-i18n="adv1Title">零時差三語單一窗口</h4>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="adv1Desc">
-              對內用中文／英文與海外 PM、工程師溝通，對外用流利日文協調日本物業管理中心與 NTT 電信商。
-            </p>
-          </div>
-
-          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
-            <i class="fa-solid fa-shield-halved text-brand-red text-xl mb-3"></i>
-            <h4 class="font-bold text-slate-900 mb-1.5" data-i18n="adv2Title">資深企業級機房與 AV 實務</h4>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="adv2Desc">
-              具備東京多項外資企業辦公室搬遷、機櫃配線、UPS 電力規劃與多會議室 Webex / AV 整合實戰經驗。
-            </p>
-          </div>
-
-          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
-            <i class="fa-solid fa-truck-fast text-brand-blue text-xl mb-3"></i>
-            <h4 class="font-bold text-slate-900 mb-1.5" data-i18n="adv3Title">彈性後勤暫存與調度</h4>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="adv3Desc">
-              解決裝修期間工地無法提前收貨的難題，先於東京據點代收檢驗，待現場具備條件再精準進場。
-            </p>
-          </div>
-
-          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
-            <i class="fa-solid fa-handshake text-slate-800 text-xl mb-3"></i>
-            <h4 class="font-bold text-slate-900 mb-1.5" data-i18n="adv4Title">高性價比按需合作</h4>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="adv4Desc">
-              無論是單次設備代收轉寄、半日現場支援或整間辦公室統包建置，皆可依專案規模彈性配合。
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="py-20 bg-brand-navy text-white border-t border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12">
-        <!-- Left Info -->
-        <div class="lg:col-span-5">
-          <div class="inline-flex items-center gap-2 text-red-400 font-semibold text-xs uppercase tracking-widest mb-2">
-            <span class="w-6 h-0.5 bg-brand-red"></span>
-            <span data-i18n="contactTag">CONTACT US</span>
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-bold mb-4" data-i18n="contactHeading">聯絡高瑞科技</h2>
-          <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-8" data-i18n="contactDesc">
-            歡迎來信討論您的東京辦公室建置、設備代收或現場技術支援需求。我們將於 24 小時內以您偏好的語言回覆。
-          </p>
-
-          <div class="space-y-4">
-            <div class="p-5 rounded-xl bg-slate-800/80 border border-slate-700">
-              <div class="text-xs text-slate-400 uppercase tracking-wider mb-1" data-i18n="contactCompanyLabel">服務單位</div>
-              <div class="font-bold text-lg text-white" data-i18n="contactCompanyName">GoRec Solutions（高瑞科技）</div>
-              <div class="text-xs text-slate-400 mt-1" data-i18n="contactArea">Tokyo, Japan</div>
-            </div>
-
-            <div class="p-5 rounded-xl bg-slate-800/80 border border-slate-700 flex items-center justify-between gap-3">
-              <div>
-                <div class="text-xs text-slate-400 uppercase tracking-wider mb-1">Email</div>
-                <a href="mailto:gorec.support@gmail.com" class="font-mono text-sm sm:text-base text-blue-400 hover:text-blue-300 transition">
-                  gorec.support@gmail.com
-                </a>
-              </div>
-              <button onclick="copyEmail()" class="px-3 py-2 rounded-lg bg-slate-700 hover:bg-slate-600 text-xs font-medium text-white transition shrink-0 flex items-center gap-1.5">
-                <i class="fa-regular fa-copy"></i>
-                <span id="copyEmailText" data-i18n="copyBtn">複製信箱</span>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Quick Inquiry Form -->
-        <div class="lg:col-span-7">
-          <div class="bg-white text-slate-800 rounded-2xl p-7 sm:p-8 shadow-2xl">
-            <h3 class="text-xl font-bold text-slate-900 mb-2" data-i18n="formTitle">線上專案與支援需求單</h3>
-            <p class="text-xs sm:text-sm text-slate-500 mb-6" data-i18n="formSub">
-              填寫以下資訊後，可直接開啟您的郵件軟體發送至 gorec.support@gmail.com，或一鍵複製摘要貼至 LINE / WhatsApp 傳送。
-            </p>
-
-            <form id="inquiryForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
-              <div class="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lblName">聯絡人 / 公司名稱 *</label>
-                  <input type="text" id="fName" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-blue" placeholder="e.g. Alex / ABC Tech" />
-                </div>
-                <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lblEmail">您的電子信箱 *</label>
-                  <input type="email" id="fEmail" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-blue" placeholder="name@company.com" />
-                </div>
-              </div>
-
-              <div class="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lblService">需求類別</label>
-                  <select id="fService" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-blue">
-                    <option value="設備代收、驗貨與轉寄" data-i18n="opt1">設備代收、驗貨與轉寄</option>
-                    <option value="現場技術支援 (Smart Hands)" data-i18n="opt2">現場技術支援（Smart Hands）</option>
-                    <option value="新設辦公室 IT & AV 建置" data-i18n="opt3">新設辦公室 IT &amp; AV 建置</option>
-                    <option value="其他專案合作諮詢" data-i18n="opt4">其他專案合作諮詢</option>
-                  </select>
-                </div>
-                <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lblTimeline">預計時程</label>
-                  <input type="text" id="fTimeline" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-blue" placeholder="e.g. 2027 Q1 / Next Month" />
-                </div>
-              </div>
-
-              <div>
-                <label class="block text-xs font-semibold text-slate-700 mb-1.5" data-i18n="lblDetails">需求說明（設備數量、現場地點或施工內容）*</label>
-                <textarea id="fDetails" rows="4" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-blue"></textarea>
-              </div>
-
-              <div class="flex flex-wrap items-center gap-3 pt-2">
-                <button type="submit" class="px-6 py-3 rounded-lg bg-brand-blue hover:bg-brand-blueDark text-white font-medium text-sm transition flex items-center gap-2">
-                  <i class="fa-regular fa-envelope"></i>
-                  <span data-i18n="btnSendMail">透過 Email 寄出需求</span>
-                </button>
-                <button type="button" onclick="copyInquirySummary()" class="px-5 py-3 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-medium text-sm border border-slate-300 transition flex items-center gap-2">
-                  <i class="fa-regular fa-clipboard"></i>
-                  <span id="copySummaryText" data-i18n="btnCopySummary">複製需求摘要</span>
-                </button>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-900 text-xs">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="flex items-center gap-2">
-        <span class="font-display font-bold text-slate-200" data-i18n="footerBrand">GoRec Solutions 高瑞科技</span>
-        <span>•</span>
-        <span>Tokyo, Japan</span>
-      </div>
-      <div>
-        &copy; <span id="year"></span> GoRec Solutions. All rights reserved. | gorec.support@gmail.com
-      </div>
-    </div>
-  </footer>
-
-  <!-- I18N & Interactive Script -->
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    const translations = {
-      zh: {
-        brandSub: "高瑞科技",
-        navServices: "核心服務",
-        navWorkflow: "協作流程",
-        navAdvantages: "服務優勢",
-        navContact: "聯絡我們",
-        heroBadge: "TOKYO, JAPAN • 中・英・日三語在地技術窗口",
-        heroTitle1: "東京在地 IT / AV 基礎設施",
-        heroTitle2: "與設備後勤支援夥伴",
-        heroDesc: "GoRec Solutions（高瑞科技）專為海外企業、新設立日本法人與跨國 IT 團隊提供東京在地支援。從設備代收驗貨、機房結構化佈線、會議室 AV 整合到現場遠端連線配合，單一三語窗口高效落地。",
-        heroCtaPrimary: "諮詢專案與設備支援",
-        heroCtaSecondary: "瀏覽服務項目",
-        stat1: "三語無縫技術對接",
-        stat2: "東京都設備代收與現場響應",
-        stat3: "機櫃上架與遠端聯調配合",
-        stat4: "新設辦公室弱電與視訊統包",
-        servicesTag: "CORE SERVICES",
-        servicesHeading: "三大核心在地支援服務",
-        servicesSubheading: "解決海外總部「人在國外、設備先到日本、現場需要專業技術人員執行」的跨國落地痛點。",
-        srv1Title: "日本設備代收、驗貨與轉寄",
-        srv1Desc: "提供東京都本地收貨據點，代收從海外寄往日本的伺服器、網路與 AV 設備，並依專案時程配送至最終客戶現場。",
-        srv1Li1: "海外貨運代收與清關後本地簽收",
-        srv1Li2: "開箱外觀拍照存證與通電初檢",
-        srv1Li3: "短期暫存保管及指定日期轉寄／專送",
-        srv2Title: "現場技術支援（Smart Hands）",
-        srv2Desc: "無需派員專程飛往日本，由我們擔任您的東京現場雙手，精準執行物理上架、佈線與遠端設定聯調。",
-        srv2Li1: "機櫃設備上架、結構化網路與光纖佈線",
-        srv2Li2: "提供現場連線支援，配合海外工程師遠端設定與測試",
-        srv2Li3: "門禁讀卡機、CCTV 監控及弱電硬體安裝",
-        srv3Title: "新設辦公室 IT & AV 統包建置",
-        srv3Desc: "協助新設立日本法人或分支機構從零建置穩定、合規的辦公網路、機房電力備援與高品質視訊會議環境。",
-        srv3Li1: "日本商業光纖（NTT 等）與固定 IP 申請施工協調",
-        srv3Li2: "企業級 Wi-Fi、防火牆／路由器與機房 UPS 配置",
-        srv3Li3: "會議室視訊（Webex / Teams / Zoom）與商業音響整合",
-        flowTag: "COLLABORATION WORKFLOW",
-        flowHeading: "三步驟標準跨國協作流程",
-        step1Title: "需求確認與設備寄出",
-        step1Desc: "透過中／英／日三語確認施工範圍或收貨清單；設備寄抵東京後，即時回傳開箱照片與通電檢測狀態。",
-        step2Title: "東京在地執行與遠端連線配合",
-        step2Desc: "依排程送達客戶現場，完成機櫃上架、結構化佈線與 AV 安裝，並提供現場連線支援，配合海外工程師進行遠端設定與測試。",
-        step3Title: "測試驗收與報告交付",
-        step3Desc: "完成線路標籤整理、訊號與連線測試，提供完整現場完工照片與設備清點紀錄，順利交付上線。",
-        advTag: "WHY GOREC SOLUTIONS",
-        advHeading: "為什麼選擇高瑞科技？",
-        advDesc: "日本企業大樓與電信商對施工規範、進場申請及日文溝通要求嚴謹。我們熟悉日本在地商業大樓物業流程，同時能直接以中文與英文向您的總部團隊精準匯報。",
-        adv1Title: "零時差三語單一窗口",
-        adv1Desc: "對內用中文／英文與海外 PM、工程師溝通，對外用流利日文協調日本物業管理中心與 NTT 電信商。",
-        adv2Title: "資深企業級機房與 AV 實務",
-        adv2Desc: "具備東京多項外資企業辦公室搬遷、機櫃配線、UPS 電力規劃與多會議室 Webex / AV 整合實戰經驗。",
-        adv3Title: "彈性後勤暫存與調度",
-        adv3Desc: "解決裝修期間工地無法提前收貨的難題，先於東京據點代收檢驗，待現場具備條件再精準進場。",
-        adv4Title: "高性價比按需合作",
-        adv4Desc: "無論是單次設備代收轉寄、半日現場支援或整間辦公室統包建置，皆可依專案規模彈性配合。",
-        contactTag: "CONTACT US",
-        contactHeading: "聯絡高瑞科技",
-        contactDesc: "歡迎來信討論您的東京辦公室建置、設備代收或現場技術支援需求。我們將於 24 小時內以您偏好的語言回覆。",
-        contactCompanyLabel: "服務單位",
-        contactCompanyName: "GoRec Solutions（高瑞科技）",
-        contactArea: "Tokyo, Japan",
-        copyBtn: "複製信箱",
-        formTitle: "線上專案與支援需求單",
-        formSub: "填寫以下資訊後，可直接開啟您的郵件軟體發送至 gorec.support@gmail.com，或一鍵複製摘要貼至 LINE / WhatsApp 傳送。",
-        lblName: "聯絡人 / 公司名稱 *",
-        lblEmail: "您的電子信箱 *",
-        lblService: "需求類別",
-        opt1: "設備代收、驗貨與轉寄",
-        opt2: "現場技術支援（Smart Hands）",
-        opt3: "新設辦公室 IT & AV 建置",
-        opt4: "其他專案合作諮詢",
-        lblTimeline: "預計時程",
-        lblDetails: "需求說明（設備數量、現場地點或施工內容）*",
-        btnSendMail: "透過 Email 寄出需求",
-        btnCopySummary: "複製需求摘要",
-        footerBrand: "GoRec Solutions 高瑞科技"
-      },
-      en: {
-        brandSub: "Tokyo IT / AV & Logistics",
-        navServices: "Services",
-        navWorkflow: "Workflow",
-        navAdvantages: "Why Us",
-        navContact: "Contact",
-        heroBadge: "TOKYO, JAPAN • Trilingual (EN / ZH / JA) On-Site Partner",
-        heroTitle1: "Tokyo On-Site IT / AV Infrastructure",
-        heroTitle2: "& Equipment Logistics Partner",
-        heroDesc: "GoRec Solutions provides trilingual on-the-ground engineering and logistics support in Tokyo for overseas companies and regional IT teams—covering equipment receiving, structured cabling, meeting room AV, and on-site remote support.",
-        heroCtaPrimary: "Inquire About a Project",
-        heroCtaSecondary: "Explore Services",
-        stat1: "Seamless Trilingual Communication",
-        stat2: "Tokyo Equipment Receiving & Dispatch",
-        stat3: "Rack Mounting & Remote Support",
-        stat4: "Turnkey Office IT & AV Setup",
-        servicesTag: "CORE SERVICES",
-        servicesHeading: "Three Core Tokyo Support Pillars",
-        servicesSubheading: "Bridging the gap when your hardware ships to Japan ahead of your team or requires certified local hands on site.",
-        srv1Title: "Equipment Receiving, Inspection & Forwarding",
-        srv1Desc: "A reliable Tokyo receiving point for servers, networking gear, and AV hardware shipped from overseas, delivered to your site on schedule.",
-        srv1Li1: "Local receiving and post-customs sign-off in Tokyo",
-        srv1Li2: "Unboxing photo documentation & initial power-on checks",
-        srv1Li3: "Short-term storage & scheduled site delivery/forwarding",
-        srv2Title: "On-Site Smart Hands Engineering",
-        srv2Desc: "Avoid costly international travel. We act as your trusted technical hands on site in Tokyo for physical installation and remote commissioning.",
-        srv2Li1: "Server rack mounting, structured copper & fiber cabling",
-        srv2Li2: "On-site remote access & hands-on support for your remote engineering team",
-        srv2Li3: "Access control readers, CCTV & low-voltage hardware setup",
-        srv3Title: "Japan Office IT & Meeting Room AV Setup",
-        srv3Desc: "End-to-end infrastructure setup for newly established Japan entities and branch offices, built to enterprise standards.",
-        srv3Li1: "Japanese carrier fiber (NTT, etc.) & static IP coordination",
-        srv3Li2: "Enterprise Wi-Fi, router/firewall & server rack UPS deployment",
-        srv3Li3: "Video conferencing (Webex / Teams / Zoom) & commercial audio",
-        flowTag: "COLLABORATION WORKFLOW",
-        flowHeading: "3-Step Cross-Border Execution",
-        step1Title: "Scope Confirmation & Shipment",
-        step1Desc: "Align on scope or packing lists in English, Mandarin, or Japanese. Once hardware arrives in Tokyo, receive unboxing photos and power-on reports.",
-        step2Title: "On-Site Deployment & Remote Support",
-        step2Desc: "Deliver to site on schedule, execute rack mounting, cabling, and AV installation, and provide on-site remote access for your remote engineering team.",
-        step3Title: "Testing, Labeling & Handover",
-        step3Desc: "Complete port labeling, signal verification, and completion photo reports for a smooth production go-live.",
-        advTag: "WHY GOREC SOLUTIONS",
-        advHeading: "Why Partner with GoRec Solutions?",
-        advDesc: "Japanese commercial buildings and telecom carriers enforce strict work permits and Japanese-only procedures. We handle local building management seamlessly while reporting clearly to your HQ in English or Mandarin.",
-        adv1Title: "Zero-Friction Trilingual PM",
-        adv1Desc: "Direct English/Mandarin reporting to your HQ, paired with fluent Japanese coordination with building management and NTT.",
-        adv2Title: "Enterprise Rack & AV Experience",
-        adv2Desc: "Proven track record in Tokyo office relocations, structured cabling, UPS power planning, and multi-room Webex/AV rollouts.",
-        adv3Title: "Flexible Pre-Staging & Storage",
-        adv3Desc: "Receive and inspect equipment in Tokyo before your new office fit-out site is ready to accept deliveries.",
-        adv4Title: "Scalable On-Demand Engagement",
-        adv4Desc: "From single shipment handling and half-day Smart Hands to full office turn-key buildouts.",
-        contactTag: "CONTACT US",
-        contactHeading: "Get in Touch",
-        contactDesc: "Reach out to discuss your upcoming Tokyo office rollout, hardware logistics, or on-site Smart Hands needs. We respond within 24 hours.",
-        contactCompanyLabel: "Service Provider",
-        contactCompanyName: "GoRec Solutions",
-        contactArea: "Tokyo, Japan",
-        copyBtn: "Copy Email",
-        formTitle: "Project & Support Inquiry",
-        formSub: "Fill in your project details to launch an email to gorec.support@gmail.com or copy a formatted summary to paste into WhatsApp / LINE.",
-        lblName: "Contact Name / Company *",
-        lblEmail: "Your Email Address *",
-        lblService: "Service Category",
-        opt1: "Equipment Receiving, Inspection & Forwarding",
-        opt2: "On-Site Smart Hands Support",
-        opt3: "Japan Office IT & AV Setup",
-        opt4: "Other Project Inquiry",
-        lblTimeline: "Target Timeline",
-        lblDetails: "Project Details (Hardware list, site location, or scope) *",
-        btnSendMail: "Send via Email",
-        btnCopySummary: "Copy Inquiry Summary",
-        footerBrand: "GoRec Solutions"
-      },
-      ja: {
-        brandSub: "ゴーレックソリューションズ",
-        navServices: "サービス内容",
-        navWorkflow: "導入フロー",
-        navAdvantages: "選ばれる理由",
-        navContact: "お問い合わせ",
-        heroBadge: "TOKYO, JAPAN • 日・英・中 3ヶ国語対応の現地技術窓口",
-        heroTitle1: "東京エリア IT・AVインフラ構築",
-        heroTitle2: "および機材受取代行・現地支援",
-        heroDesc: "GoRec Solutions（ゴーレックソリューションズ）は、外資系企業様や海外拠点様の日本進出・オフィス開設に伴う機材受取代行、ラック・LAN配線工事、会議室AV構築、オンサイト技術支援を3ヶ国語でワンストップ提供いたします。",
-        heroCtaPrimary: "プロジェクト・作業のご相談",
-        heroCtaSecondary: "サービス一覧を見る",
-        stat1: "日・英・中の3ヶ国語シームレス対応",
-        stat2: "東京都内での機材受取・検品・配送",
-        stat3: "ラック搭載・リモート設定現地支援",
-        stat4: "新設オフィス弱電・Web会議一括構築",
-        servicesTag: "CORE SERVICES",
-        servicesHeading: "3つのコア・オンサイト支援サービス",
-        servicesSubheading: "「海外本社から日本へ機材を先行発送したい」「現地で信頼できるエンジニアに作業を任せたい」という課題を解決します。",
-        srv1Title: "機材受取代行・検品・一時保管・転送",
-        srv1Desc: "海外から発送されるサーバー、ネットワーク機器、AV機材を東京都内の拠点で代理受取し、スケジュールに合わせて現場へ納品いたします。",
-        srv1Li1: "海外貨物の代理受取および通関後の国内受領対応",
-        srv1Li2: "開梱時の外観写真報告および通電初期チェック",
-        srv1Li3: "短期一時保管および指定日時の現場配送・転送",
-        srv2Title: "オンサイト技術支援（Smart Hands）",
-        srv2Desc: "海外から技術者を派遣することなく、東京現地のエンジニアとして物理設置・配線工事からリモート設定の現地補助まで正確に遂行します。",
-        srv2Li1: "サーバーラック搭載、LAN・光ファイバー構造化配線",
-        srv2Li2: "現地での接続対応を行い、海外エンジニアのリモート設定・テストを支援",
-        srv2Li3: "入退室カードリーダー・防犯カメラ（CCTV）等の弱電設置",
-        srv3Title: "新設オフィス IT・会議室AVシステム構築",
-        srv3Desc: "日本法人設立や拠点開設にあたり、安定した法人ネットワーク環境・電源バックアップ・高品質なWeb会議室をゼロから構築します。",
-        srv3Li1: "法人向け光回線（NTT等）・固定IPの手配および工事立ち会い",
-        srv3Li2: "企業向けWi-Fi・ルーター／FW構築、無停電電源装置（UPS）構成",
-        srv3Li3: "Web会議（Webex / Teams / Zoom）および商業空間音響の設計・施工",
-        flowTag: "COLLABORATION WORKFLOW",
-        flowHeading: "3ステップの標準プロジェクト進行フロー",
-        step1Title: "要件確認・機材の東京発送",
-        step1Desc: "日・英・中のご希望言語で作業範囲や機材リストを確認。東京到着後、開梱写真と通電確認レポートを速やかに共有します。",
-        step2Title: "東京現地施工・リモート設定支援",
-        step2Desc: "指定日に現場へ搬入し、ラック搭載・配線・AV機器設置を実施。現地での接続対応を行い、海外エンジニアのリモート設定・テストを支援します。",
-        step3Title: "疎通テスト・完了報告書提出",
-        step3Desc: "ケーブルラベリング、信号・通信テストを完了後、施工完了写真と資産管理リストをご提出し、本番稼働へ引き継ぎます。",
-        advTag: "WHY GOREC SOLUTIONS",
-        advHeading: "GoRec Solutions が選ばれる理由",
-        advDesc: "日本のオフィスビル管理会社や通信キャリアとの調整には、厳格な作業申請と日本語での専門的な折衝が求められます。現地ビル側との調整から海外本社への英語・中国語での報告まで一貫して対応いたします。",
-        adv1Title: "3ヶ国語対応のシングル窓口",
-        adv1Desc: "海外本社様とは英語・中国語で直接報告し、日本のビル管理会社やNTT等の通信キャリアとは日本語で円滑に調整します。",
-        adv2Title: "豊富なエンタープライズ施工実績",
-        adv2Desc: "東京での外資系オフィス移転、ラック・UPS構築、複数会議室のWebex / AVシステム統合など豊富な実務経験を有しています。",
-        adv3Title: "内装工事に合わせた柔軟な事前保管",
-        adv3Desc: "オフィス内装工事中で現場納品ができない期間も、東京拠点で事前に受取・検品を行い、搬入可能日に合わせて納品可能です。",
-        adv4Title: "スポットから一括構築まで柔軟対応",
-        adv4Desc: "1回の機材受取代行や半日のオンサイト作業から、新設オフィスのIT・AV一括構築まで規模に応じて柔軟に承ります。",
-        contactTag: "CONTACT US",
-        contactHeading: "お問い合わせ",
-        contactDesc: "東京オフィスのIT・AV構築、機材受取代行、オンサイト技術支援に関するご相談は、下記メールまたはフォームよりお気軽にお問い合わせください。24時間以内にご希望の言語で返信いたします。",
-        contactCompanyLabel: "事業者名",
-        contactCompanyName: "GoRec Solutions（ゴーレックソリューションズ）",
-        contactArea: "Tokyo, Japan / 東京都",
-        copyBtn: "メールをコピー",
-        formTitle: "オンラインお問い合わせ・作業依頼フォーム",
-        formSub: "必要事項をご入力の上、メールソフトを起動して gorec.support@gmail.com へ送信するか、依頼内容をコピーしてご連絡ください。",
-        lblName: "ご担当者名 / 貴社名 *",
-        lblEmail: "メールアドレス *",
-        lblService: "ご相談内容",
-        opt1: "機材受取代行・検品・転送",
-        opt2: "オンサイト技術支援（Smart Hands）",
-        opt3: "新設オフィス IT・AVシステム構築",
-        opt4: "その他プロジェクトのご相談",
-        lblTimeline: "ご希望時期",
-        lblDetails: "詳細内容（機材数量、現場エリア、作業内容など）*",
-        btnSendMail: "メールソフトで送信する",
-        btnCopySummary: "依頼内容をコピー",
-        footerBrand: "GoRec Solutions ゴーレックソリューションズ"
-      }
-    };
-
-    let currentLang = 'zh';
-
-    function setLanguage(lang) {
-      currentLang = lang;
-      document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : lang;
-
-      if (lang === 'zh') {
-        document.title = 'GoRec Solutions 高瑞科技 | Tokyo On-Site IT / AV Infrastructure & Logistics';
-      } else if (lang === 'ja') {
-        document.title = 'GoRec Solutions ゴーレックソリューションズ | 東京エリア IT・AVインフラ構築・現地技術支援';
-      } else {
-        document.title = 'GoRec Solutions | Tokyo On-Site IT / AV Infrastructure & Logistics';
-      }
-
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.classList.remove('bg-brand-blue', 'text-white', 'shadow-sm');
-        btn.classList.add('text-slate-300');
-      });
-      const activeBtn = document.getElementById('btn-' + lang);
-      activeBtn.classList.add('bg-brand-blue', 'text-white', 'shadow-sm');
-      activeBtn.classList.remove('text-slate-300');
-
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (translations[lang] && translations[lang][key]) {
-          el.textContent = translations[lang][key];
-        }
-      });
-    }
-
-    function copyEmail() {
-      navigator.clipboard.writeText('gorec.support@gmail.com');
-      const label = document.getElementById('copyEmailText');
-      const original = label.textContent;
-      label.textContent = currentLang === 'ja' ? 'コピー完了!' : (currentLang === 'en' ? 'Copied!' : '已複製!');
-      setTimeout(() => { label.textContent = original; }, 2000);
-    }
-
-    function buildSummaryText() {
-      const name = document.getElementById('fName').value.trim();
-      const email = document.getElementById('fEmail').value.trim();
-      const serviceSelect = document.getElementById('fService');
-      const service = serviceSelect.options[serviceSelect.selectedIndex].text;
-      const timeline = document.getElementById('fTimeline').value.trim() || 'TBD';
-      const details = document.getElementById('fDetails').value.trim();
-
-      return `[GoRec Solutions Inquiry]\n` +
-             `Contact / Company: ${name}\n` +
-             `Email: ${email}\n` +
-             `Service: ${service}\n` +
-             `Timeline: ${timeline}\n` +
-             `Details:\n${details}`;
-    }
-
-    function handleFormSubmit(e) {
-      e.preventDefault();
-      const name = document.getElementById('fName').value.trim();
-      const serviceSelect = document.getElementById('fService');
-      const service = serviceSelect.options[serviceSelect.selectedIndex].text;
-      const subject = encodeURIComponent(`[GoRec Solutions] ${service} - ${name}`);
-      const body = encodeURIComponent(buildSummaryText());
-      window.location.href = `mailto:gorec.support@gmail.com?subject=${subject}&body=${body}`;
-    }
-
-    function copyInquirySummary() {
-      const summary = buildSummaryText();
-      navigator.clipboard.writeText(summary);
-      const label = document.getElementById('copySummaryText');
-      const original = label.textContent;
-      label.textContent = currentLang === 'ja' ? 'コピー完了!' : (currentLang === 'en' ? 'Copied!' : '已複製摘要!');
-      setTimeout(() => { label.textContent = original; }, 2000);
-    }
-  </script>
-</body>
-</html>
+              <span data-i18n="srv3Li3">會議室
